@@ -77,4 +77,4 @@
 
 *本文為 2026 年 12 月的個人觀念與探索方向，並非已完成的產品承諾。實際 VM 的權限、套件、成本、保留及重建能力須依服務與使用情境確認。*
 
-Falo x Force 2026/12
+<img src="FALO-clover-formal-v1.svg" width="48" alt="FALO 四葉草 Logo"> Falo x Force 2026/12
