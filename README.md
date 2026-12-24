@@ -1,6 +1,6 @@
 # 還記得網咖時代嗎？AI 網咖，重新想像未來的工作方式
 
-**Force Cheng｜Falo x Force 2026/12**
+**[Force Cheng](https://force.formosa-ai.com/)｜[Falo](https://formosa-ai.com/) x Force Cheng 2026/12**
 
 還記得網咖時代嗎？
 
@@ -77,4 +77,6 @@
 
 *本文為 2026 年 12 月的個人觀念與探索方向，並非已完成的產品承諾。實際 VM 的權限、套件、成本、保留及重建能力須依服務與使用情境確認。*
 
-<img src="FALO-clover-formal-v1.svg" width="48" alt="FALO 四葉草 Logo"> Falo x Force 2026/12
+<img src="FALO-clover-formal-v1.svg" width="48" alt="FALO 四葉草 Logo"> Falo x Force Cheng 2026/12
+
+延伸閱讀：[第二篇：Grok 為何要佈局各種 VM？](https://force-taiwan.github.io/grok-vm-strategy/)
